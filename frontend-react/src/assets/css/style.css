@@ -1,0 +1,15 @@
+body {
+  background-color: #212259;
+}
+.bg-light-dark {
+  background-color: #2c2f70;
+}
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  flex: 1;
+}
